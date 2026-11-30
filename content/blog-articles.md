@@ -152,7 +152,7 @@ Quelques éléments expliquent l'essentiel de l'écart :
 
 - la durée et le format : une sortie rapide autour du pâté de maisons coûte forcément moins cher qu'une vraie balade de plusieurs heures en pleine nature
 - solo ou en groupe : un promeneur qui s'occupe d'un seul chien à la fois facture logiquement plus cher qu'une sortie en meute, où le coût se répartit
-- le transport : un moyen de locomotion qui vient chercher votre chien à domicile pour l'emmener en forêt, ça a un coût, et ça se reflète dans le tarif
+- le transport : un moyen de locomotion qui récupère votre chien près de chez vous pour l'emmener en forêt, ça a un coût, et ça se reflète dans le tarif
 - l'engagement : une prestation ponctuelle revient presque toujours plus cher qu'un abonnement régulier
 - l'expérience et les certifications : un promeneur de chien certifié ACACED, formé à l'éducation positive et naturelle, ne facture pas comme quelqu'un qui a ouvert un compte sur une application le mois dernier
 
@@ -303,7 +303,7 @@ Une garderie regroupe plusieurs chiens en intérieur pendant la journée, souven
 
 C'est l'option la plus connue : un promeneur de chien vient chercher votre chien à la maison pour une sortie de vingt à trente minutes en milieu de journée. Ça casse la solitude, ça permet une pause pipi, et c'est clairement mieux que rien. Mais pour un chien seul huit ou neuf heures, une demi-heure de trottoir au milieu de la journée reste une goutte d'eau. Ça soulage le sentiment de culpabilité plus que ça ne répond au vrai besoin du chien.
 
-## La balade en meute avec ramassage à domicile
+## La balade en meute avec ramassage près de chez vous
 
 C'est la solution qu'on propose chez Toutou Crew, et je vais être honnête, c'est aussi celle qui correspond le mieux à un chien seul toute la journée. Je passe le chercher en début de matinée, il part deux heures en pleine liberté au Bois de Vincennes ou en Forêt de Bondy avec sa meute, encadré par un promeneur de chien professionnel, puis il est redéposé en début d'après-midi. Le reste de l'après midi, votre chien ne s'ennuie pas en vous attendant : il dort, complètement dépensé, autant physiquement que mentalement. C'est toute la différence qu'apporte une vraie matinée de liberté en meute, entre éducation positive et éducation naturelle, plutôt qu'une simple pause sur le trottoir.
 
@@ -751,7 +751,7 @@ Presque 1000 hectares. C'est la taille du Bois de Vincennes, un des plus grands 
 
 ## Comment y aller depuis Paris
 
-Le Bois de Vincennes est accessible directement en métro, ligne 1, jusqu'au terminus Château de Vincennes. Depuis le 19e arrondissement, il faut compter une trentaine de minutes de trajet, ce qui en fait une sortie tout à fait envisageable pour un week-end, même sans voiture. C'est d'ailleurs exactement le trajet qu'on fait chaque jour chez Toutou Crew, avec un point de ramassage à domicile pour éviter ce trajet aux maîtres qui n'ont pas le temps de le faire eux mêmes en semaine.
+Le Bois de Vincennes est accessible directement en métro, ligne 1, jusqu'au terminus Château de Vincennes. Depuis le 19e arrondissement, il faut compter une trentaine de minutes de trajet, ce qui en fait une sortie tout à fait envisageable pour un week-end, même sans voiture. C'est d'ailleurs exactement le trajet qu'on fait chaque jour chez Toutou Crew, avec un point de ramassage dans le quartier pour éviter ce trajet aux maîtres qui n'ont pas le temps de le faire eux mêmes en semaine.
 
 ## Les zones à connaître
 
