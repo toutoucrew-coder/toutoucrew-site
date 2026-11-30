@@ -84,7 +84,7 @@ def parse_articles_md():
         fields = {}
         body_start = 0
         for i, line in enumerate(lines):
-            match = re.match(r"^(Titre|Date|Tag|Description)\s*:\s*(.*)$", line)
+            match = re.match(r"^(Titre SEO|Titre|Date|Tag|Description)\s*:\s*(.*)$", line)
             if match:
                 fields[match.group(1)] = match.group(2).strip()
                 body_start = i + 1
@@ -122,8 +122,7 @@ def parse_articles_md():
             else:
                 blocks.append({"type": "p", "text": p.replace("\n", " ")})
 
-        articles.append(
-            {
+        article = {
                 "slug": slugify(title),
                 "title": title,
                 "category": tag,
@@ -131,8 +130,10 @@ def parse_articles_md():
                 "excerpt": fields["Description"],
                 "date": fields["Date"],
                 "body": blocks,
-            }
-        )
+        }
+        if "Titre SEO" in fields:
+            article["meta_title"] = fields["Titre SEO"]
+        articles.append(article)
 
     return articles
 

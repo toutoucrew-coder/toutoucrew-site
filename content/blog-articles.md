@@ -11,6 +11,13 @@ Champs obligatoires pour chaque article :
 - Tag : un des tags suivants uniquement (respecter l'orthographe exacte) :
   Comportement, Bien-être, Vie pratique, Toutou Crew, Chiens de Roumanie
 - Description : une phrase affichée sur la carte de la liste des articles
+  (c'est aussi la description affichée par Google)
+
+Champ facultatif :
+- Titre SEO : le titre affiché dans l'onglet et dans les résultats Google, s'il
+  doit être différent du titre de l'article. Utile pour changer ce que Google
+  affiche sans changer l'adresse de la page (qui est fabriquée à partir du Titre :
+  ne jamais modifier le Titre d'un article déjà publié).
 
 Après les champs, une ligne vide, puis le texte de l'article :
 - un paragraphe = du texte normal
@@ -132,9 +139,10 @@ Si votre chien vous traîne encore à chaque sortie, la première rencontre, une
 Camille, dog walker et éducateur canin certifié ACACED. Promenade chien autour des Buttes-Chaumont, dans le 19e.
 %%% NOUVEL ARTICLE %%%
 Titre: Combien coûte un promeneur de chien à Paris ?
+Titre SEO: Promeneur de chien à Paris : tarifs et prix d'une promenade canine | Toutou Crew
 Date: 2026-08-17
 Tag: Vie pratique
-Description: Combien coûte un promeneur de chien à Paris ? Le détail des tarifs, ce qui les justifie, et comment choisir en toute transparence.
+Description: Tarif d'un promeneur de chien à Paris : prix d'une promenade solo ou en meute, ce qui le fait varier, et la grille complète de Toutou Crew, dès 140 € par mois.
 
 140 euros par mois. C'est le tarif de base chez Toutou Crew pour une balade par semaine. Je préfère commencer par un vrai chiffre plutôt que par des généralités, parce que c'est exactement ce que vous êtes venu chercher sur cette page.
 
@@ -145,6 +153,12 @@ Le souci, c'est que ce chiffre seul ne veut pas dire grand-chose. Un prix, sans 
 Le prix d'un promeneur de chien à Paris, ou d'un dog walker si vous préférez ce terme, peut aller du simple au triple selon ce qu'on achète réellement. Une balade solo de vingt minutes réservée sur une application, avec un promeneur occasionnel qui arrondit ses fins de mois, ne coûte pas le même prix qu'une balade en meute de deux heures en forêt, encadrée par un professionnel certifié qui en a fait son métier à temps plein.
 
 Ce n'est pas une histoire d'arnaque d'un côté ou de prix gonflé de l'autre. C'est juste que ce sont deux services complètement différents, et je pense sincèrement que c'est ce qui manque le plus souvent dans les comparaisons de prix qu'on voit passer : personne ne compare vraiment ce qui est comparable.
+
+## Prix d'une promenade canine : solo ou en meute
+
+Pour avoir des repères concrets : sur les plateformes de mise en relation entre maîtres et promeneurs, une promenade de chien de vingt à trente minutes se trouve souvent entre 10 et 25 euros. C'est en général une sortie en solo, autour de chez vous, en laisse, avec un promeneur plus ou moins expérimenté selon les profils.
+
+Une balade en meute en forêt fonctionne autrement : la sortie dure plus longtemps, le transport est compris, et le tarif de la promenade se répartit entre les chiens du groupe. Chez Toutou Crew, une fois l'abonnement ramené à la balade, ça revient à environ 29 à 32 euros pour deux heures de liberté au Bois de Vincennes ou en Forêt de Bondy, selon la fréquence choisie. Plus cher qu'une sortie de vingt minutes, oui, mais pour quatre à six fois plus de temps dehors, et un tout autre contenu.
 
 ## Ce qui fait varier le tarif
 
@@ -158,7 +172,7 @@ Quelques éléments expliquent l'essentiel de l'écart :
 
 Aucun de ces critères n'est un détail. Ensemble, ils expliquent pourquoi deux prix qui semblent parler de la même chose peuvent en réalité couvrir des réalités très différentes.
 
-## Ce que ça donne chez Toutou Crew
+## Les tarifs de Toutou Crew
 
 Pour être totalement transparent, voici comment ça se structure chez moi. La première rencontre, une balade d'une heure aux Buttes-Chaumont où on évalue ensemble si votre chien est prêt à rejoindre le groupe, est offerte. La balade d'essai qui suit, en conditions réelles avec le reste de la meute, coûte 35 euros.
 
@@ -318,9 +332,10 @@ Si vous voulez voir ce que ça donnerait pour votre chien, la première rencontr
 Camille, promeneur de chien certifié ACACED, éducateur canin le long du canal de l'Ourcq.
 %%% NOUVEL ARTICLE %%%
 Titre: Mon chien est réactif face aux autres chiens : que faire ?
+Titre SEO: Chien réactif envers les autres chiens : la méthode qui marche | Toutou Crew
 Date: 2026-09-21
 Tag: Comportement
-Description: Un chien réactif face aux autres chiens n'est pas forcément dangereux. Comprendre la vraie cause et la méthode de désensibilisation qui fonctionne.
+Description: Il aboie, tire ou se fige dès qu'il croise un congénère ? Ce n'est presque jamais de l'agressivité. Les signes à repérer et la méthode douce qui l'apaise.
 
 Un chien qui aboie, tire, ou se met à hurler dès qu'il aperçoit un autre chien au loin, beaucoup de maîtres pensent d'abord que leur chien est agressif, voire dangereux. Dans la grande majorité des cas, c'est plus nuancé que ça. C'est de la réactivité, et la nuance change complètement la façon de la traiter.
 
@@ -365,9 +380,10 @@ Si votre chien est réactif face à ses congénères, n'hésitez pas à me conta
 Camille, dog walker certifié ACACED, secteur Jaurès-Stalingrad, à Paris et à Pantin.
 %%% NOUVEL ARTICLE %%%
 Titre: Pourquoi mon chien est toujours plein d'énergie même après une balade ?
+Titre SEO: Chien jamais fatigué après la balade : les 3 vraies raisons | Toutou Crew
 Date: 2026-10-05
 Tag: Bien-être
-Description: Votre chien reste plein d'énergie même après une longue balade ? La dépense physique ne suffit pas toujours, la fatigue mentale compte tout autant.
+Description: Votre chien rentre aussi excité qu'il est parti ? Balade trop stimulante, pas assez de temps pour renifler, besoins de race : les 3 causes et comment y remédier.
 
 Vingt minutes de balade, et votre chien revient aussi speed qu'au départ, parfois même plus excité qu'avant de sortir. Ce paradoxe revient souvent, et la réponse tient souvent en une idée qu'on n'imagine pas : le stress accumulé pendant la balade elle même peut faire plus de mal que de bien.
 
