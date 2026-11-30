@@ -162,7 +162,7 @@ Aucun de ces critères n'est un détail. Ensemble, ils expliquent pourquoi deux 
 
 Pour être totalement transparent, voici comment ça se structure chez moi. La première rencontre, une balade d'une heure aux Buttes-Chaumont où on évalue ensemble si votre chien est prêt à rejoindre le groupe, est offerte. La balade d'essai qui suit, en conditions réelles avec le reste de la meute, coûte 35 euros.
 
-Ensuite, c'est un abonnement balade chien classique : le tarif dépend de la fréquence choisie, de 140 euros par mois pour une balade par semaine, jusqu'à 625 euros pour cinq balades par semaine. Pour un deuxième chien du même foyer, une remise d'environ 20 % s'applique sur toute la grille. Le retour au point de rendez-vous est toujours inclus, et il n'y a aucun engagement de durée.
+Ensuite, c'est un abonnement balade chien classique : le tarif dépend de la fréquence choisie, de 140 euros par mois pour une balade par semaine, jusqu'à 625 euros pour cinq balades par semaine. Pour un deuxième chien du même foyer, une remise d'environ 15 % s'applique sur toute la grille. Le retour au point de rendez-vous est toujours inclus, et il n'y a aucun engagement de durée.
 
 Je n'ai jamais aimé les prix cachés qu'on découvre seulement après avoir pris contact, donc tout ça est aussi affiché noir sur blanc sur la page tarifs du site.
 

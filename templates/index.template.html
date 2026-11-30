@@ -351,18 +351,7 @@
         <div class="pricing__panel">
           <div class="pricing__left">
             <div class="pricing__table-wrap">
-              <table class="pricing__table">
-                <caption class="sr-only">{{tarifs.table_caption}}</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">{{tarifs.table_th_frequence}}</th>
-                    <th scope="col">{{tarifs.table_th_prix}}</th>
-                  </tr>
-                </thead>
-                <tbody id="pricing-body">
-                  <!-- rempli par js/script.js selon le nombre de chiens sélectionné -->
-                </tbody>
-              </table>
+{{tarifs.tables_html}}
             </div>
 
             <p class="pricing__note">{{tarifs.note}}</p>
@@ -473,6 +462,6 @@
     </div>
   </div>
 
-  <script src="js/script.js?v=17"></script>
+  <script src="js/script.js?v=18"></script>
 </body>
 </html>

@@ -353,6 +353,37 @@ def build_blog(fr_content, content_label, preview=False):
     write_sitemap(articles)
 
 
+def render_pricing_tables_html(tarifs):
+    tables = []
+    for dogs, rows_key, caption_key in ((1, "pricing_1dog", "table_caption_1dog"), (2, "pricing_2dogs", "table_caption_2dogs")):
+        rows = []
+        for row in tarifs[rows_key]:
+            detail = (
+                f' <span style="color:var(--color-text-light); font-weight:400;">{escape_html(row["detail"])}</span>'
+                if row["detail"] else ""
+            )
+            rows.append(
+                f"                  <tr>\n"
+                f"                    <td>{escape_html(row['frequence'])}{detail}</td>\n"
+                f"                    <td>{escape_html(row['prix'])}</td>\n"
+                f"                  </tr>"
+            )
+        hidden = "" if dogs == 1 else " hidden"
+        tables.append(
+            f'              <table class="pricing__table" data-dogs="{dogs}"{hidden}>\n'
+            f'                <caption class="sr-only">{escape_html(tarifs[caption_key])}</caption>\n'
+            f"                <thead>\n"
+            f"                  <tr>\n"
+            f'                    <th scope="col">{tarifs["table_th_frequence"]}</th>\n'
+            f'                    <th scope="col">{tarifs["table_th_prix"]}</th>\n'
+            f"                  </tr>\n"
+            f"                </thead>\n"
+            f"                <tbody>\n" + "\n".join(rows) + "\n                </tbody>\n"
+            f"              </table>"
+        )
+    return "\n".join(tables)
+
+
 def build(lang="fr", preview=False):
     content_path = ROOT / "content" / f"{lang}.json"
     if not content_path.exists():
@@ -360,6 +391,7 @@ def build(lang="fr", preview=False):
 
     content = json.loads(content_path.read_text(encoding="utf-8"))
     content_label = content_path.relative_to(ROOT)
+    content["tarifs"]["tables_html"] = render_pricing_tables_html(content["tarifs"])
 
     for template_name, output_name in PAGES:
         build_page(template_name, output_name, content, content_label)

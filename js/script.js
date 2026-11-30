@@ -1,5 +1,4 @@
 // Toutou Crew — interactions du site
-// Tarifs estimés pour 2 chiens (non capturés dans le Figma) : à corriger avec les vrais chiffres.
 
 // Google Analytics : chargé uniquement après consentement (RGPD)
 (function () {
@@ -89,24 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  const pricingData = {
-    1: [
-      { frequence: "1 balade / semaine", detail: "(~4 par mois)", prix: "140€" },
-      { frequence: "2 balades / semaine", detail: "(~8 par mois)", prix: "270€" },
-      { frequence: "3 balades / semaine", detail: "(~12 par mois)", prix: "390€" },
-      { frequence: "4 balades / semaine", detail: "", prix: "510€" },
-      { frequence: "5 balades / semaine", detail: "", prix: "625€" },
-    ],
-    2: [
-      { frequence: "1 balade / semaine", detail: "(~4 par mois)", prix: "250€" },
-      { frequence: "2 balades / semaine", detail: "(~8 par mois)", prix: "485€" },
-      { frequence: "3 balades / semaine", detail: "(~12 par mois)", prix: "700€" },
-      { frequence: "4 balades / semaine", detail: "", prix: "920€" },
-      { frequence: "5 balades / semaine", detail: "", prix: "1125€" },
-    ],
-  };
-
-  const pricingBody = document.getElementById("pricing-body");
+  const pricingTables = document.querySelectorAll(".pricing__table[data-dogs]");
   const pricingImage = document.getElementById("pricing-image");
   const toggleButtons = document.querySelectorAll(".pricing__toggle-btn");
 
@@ -116,15 +98,8 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   function renderPricing(dogCount) {
-    if (!pricingBody) return;
-    pricingBody.innerHTML = "";
-    pricingData[dogCount].forEach((row) => {
-      const tr = document.createElement("tr");
-      tr.innerHTML = `
-        <td>${row.frequence} ${row.detail ? `<span style="color:var(--color-text-light); font-weight:400;">${row.detail}</span>` : ""}</td>
-        <td>${row.prix}</td>
-      `;
-      pricingBody.appendChild(tr);
+    pricingTables.forEach((table) => {
+      table.hidden = table.dataset.dogs !== String(dogCount);
     });
 
     if (pricingImage) {
