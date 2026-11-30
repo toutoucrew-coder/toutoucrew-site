@@ -44,6 +44,7 @@
     "image": "https://toutoucrew.fr/images/hero.jpg",
     "email": "toutoucrew@gmail.com",
     "telephone": "+33679603262",
+    "priceRange": "{{tarifs.jsonld_trial_price}} € – {{tarifs.jsonld_price_to}} € / mois",
     "areaServed": {
       "@type": "Place",
       "name": "{{meta.jsonld_area_served}}"
@@ -66,7 +67,24 @@
           "@type": "Service",
           "name": "{{meta.offer1_name}}",
           "description": "{{meta.offer1_description}}"
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "{{tarifs.jsonld_price_from}}",
+          "priceCurrency": "EUR",
+          "unitText": "mois",
+          "description": "Abonnement mensuel sans engagement : de {{tarifs.jsonld_price_from}} € par mois (1 balade par semaine) à {{tarifs.jsonld_price_to}} € par mois (5 balades par semaine), pour un chien."
         }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Balade d'essai avec le groupe",
+          "description": "Première balade en conditions réelles avec la meute, après la rencontre offerte aux Buttes-Chaumont."
+        },
+        "price": "{{tarifs.jsonld_trial_price}}",
+        "priceCurrency": "EUR"
       },
       {
         "@type": "Offer",
@@ -112,10 +130,10 @@
     </div>
 
     <div class="hero__media">
-      <img src="images/hero.jpg" alt="{{hero.image_alt}}" class="hero__image" width="1360" height="904" loading="eager">
+      <img src="images/hero.webp" alt="{{hero.image_alt}}" class="hero__image" width="1360" height="904" loading="eager">
       <h1 class="hero__title hero-intro hero-intro--up">{{hero.title}}</h1>
       <p class="sr-only">{{hero.sr_only_text}}</p>
-      <img src="images/illuhero.png" alt="{{hero.sticker_alt}}" class="hero__sticker hero-intro hero-intro--pop">
+      <img src="images/illuhero.webp" alt="{{hero.sticker_alt}}" class="hero__sticker hero-intro hero-intro--pop">
     </div>
 
     <div class="hero__content">
@@ -134,7 +152,7 @@
     <section class="section section--ville" id="concept" aria-labelledby="titre-ville">
       <div class="split split--illustration-left split--flat">
         <div class="split__media">
-          <img src="images/chienville.png" alt="{{concept.illustration_alt}}" class="illustration illustration--ville">
+          <img loading="lazy" decoding="async" src="images/chienville.webp" alt="{{concept.illustration_alt}}" class="illustration illustration--ville">
         </div>
         <div class="split__text">
           <h2 id="titre-ville">{{concept.title}}</h2>
@@ -147,12 +165,12 @@
     <section class="section section--white" aria-labelledby="titre-promenade">
       <div class="split split--illustration-right split--promenade">
         <div class="split__text">
-          <h2 id="titre-promenade"><span class="text-promenade-accent">{{promenade.title_brand}}</span> <img src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"> <span class="text-promenade-dark">{{promenade.title_rest}}</span></h2>
+          <h2 id="titre-promenade"><span class="text-promenade-accent">{{promenade.title_brand}}</span> <img loading="lazy" decoding="async" src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"> <span class="text-promenade-dark">{{promenade.title_rest}}</span></h2>
           <p>{{promenade.text1}}</p>
           <p>{{promenade.text2}}</p>
         </div>
         <div class="split__media">
-          <img src="images/voiture.png" alt="{{promenade.illustration_alt}}" class="illustration illustration--promenade">
+          <img loading="lazy" decoding="async" src="images/voiture.webp" alt="{{promenade.illustration_alt}}" class="illustration illustration--promenade">
         </div>
       </div>
     </section>
@@ -165,24 +183,24 @@
             <h2 id="titre-vivre">{{compagnon.title}}</h2>
             <p>{{compagnon.text}}</p>
           </div>
-          <img src="images/Chiencouche.png" alt="{{compagnon.dog_image_alt}}" class="intro-dog-image">
+          <img loading="lazy" decoding="async" src="images/Chiencouche.webp" alt="{{compagnon.dog_image_alt}}" class="intro-dog-image">
         </div>
 
         <div class="card-grid">
           <article class="card">
-            <img src="images/card-vie.jpg" alt="{{compagnon.card1_image_alt}}" class="card__image" loading="lazy" width="500" height="320">
+            <img src="images/card-vie.webp" alt="{{compagnon.card1_image_alt}}" class="card__image" loading="lazy" width="500" height="320">
             <h3 class="card__title">{{compagnon.card1_title}}</h3>
             <p class="card__text">{{compagnon.card1_text}}</p>
           </article>
 
           <article class="card">
-            <img src="images/card-meute.jpg" alt="{{compagnon.card2_image_alt}}" class="card__image" loading="lazy" width="500" height="320">
+            <img src="images/card-meute.webp" alt="{{compagnon.card2_image_alt}}" class="card__image" loading="lazy" width="500" height="320">
             <h3 class="card__title">{{compagnon.card2_title}}</h3>
             <p class="card__text">{{compagnon.card2_text}}</p>
           </article>
 
           <article class="card">
-            <img src="images/card-rappel.jpg" alt="{{compagnon.card3_image_alt}}" class="card__image" loading="lazy" width="500" height="320">
+            <img src="images/card-rappel.webp" alt="{{compagnon.card3_image_alt}}" class="card__image" loading="lazy" width="500" height="320">
             <h3 class="card__title">{{compagnon.card3_title}}</h3>
             <p class="card__text">{{compagnon.card3_text}}</p>
           </article>
@@ -197,15 +215,15 @@
     <!-- ============= UNE JOURNÉE AVEC LE TOUTOU CREW ============= -->
     <section class="section section--white" id="journee" aria-labelledby="titre-journee">
       <div class="journee-card">
-      <h2 id="titre-journee" class="section__title-center">{{journee.title_line1}}<br><span class="text-orange">{{journee.title_brand}} <img src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span></h2>
+      <h2 id="titre-journee" class="section__title-center">{{journee.title_line1}}<br><span class="text-orange">{{journee.title_brand}} <img loading="lazy" decoding="async" src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span></h2>
 
       <div class="journee-layout">
         <div class="timeline-photos">
-          <img src="images/sticker1.png" alt="{{journee.sticker_top_alt}}" class="timeline-sticker timeline-sticker--top">
-          <img src="images/journée1.png" alt="{{journee.photo_alt}}" class="timeline-photo timeline-photo--1">
-          <img src="images/journée2.png" alt="{{journee.photo_alt}}" class="timeline-photo timeline-photo--2">
-          <img src="images/journée3.png" alt="{{journee.photo_alt}}" class="timeline-photo timeline-photo--3">
-          <img src="images/sticker2.png" alt="{{journee.sticker_bottom_alt}}" class="timeline-sticker timeline-sticker--bottom">
+          <img loading="lazy" decoding="async" src="images/sticker1.png" alt="{{journee.sticker_top_alt}}" class="timeline-sticker timeline-sticker--top">
+          <img loading="lazy" decoding="async" src="images/journée1.webp" alt="{{journee.photo1_alt}}" class="timeline-photo timeline-photo--1">
+          <img loading="lazy" decoding="async" src="images/journée2.webp" alt="{{journee.photo2_alt}}" class="timeline-photo timeline-photo--2">
+          <img loading="lazy" decoding="async" src="images/journée3.webp" alt="{{journee.photo3_alt}}" class="timeline-photo timeline-photo--3">
+          <img loading="lazy" decoding="async" src="images/sticker2.png" alt="{{journee.sticker_bottom_alt}}" class="timeline-sticker timeline-sticker--bottom">
         </div>
 
         <ol class="timeline">
@@ -250,7 +268,7 @@
     <section class="section section--cream" id="etapes" aria-labelledby="titre-etapes">
       <div class="etapes-card">
       <div class="section__intro">
-        <h2 id="titre-etapes">{{etapes.title_start}} <span class="text-orange">{{etapes.title_brand}} <img src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span><br>{{etapes.title_end}}</h2>
+        <h2 id="titre-etapes">{{etapes.title_start}} <span class="text-orange">{{etapes.title_brand}} <img loading="lazy" decoding="async" src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span><br>{{etapes.title_end}}</h2>
         <p>{{etapes.text}}</p>
       </div>
 
@@ -270,22 +288,22 @@
 
           <div class="step__grid step__grid--4">
             <div class="step__point">
-              <img src="images/sociabilite.png" alt="" class="step__icon">
+              <img loading="lazy" decoding="async" src="images/sociabilite.png" alt="" class="step__icon">
               <p class="step__point-title">{{etapes.step1_point1_title}}</p>
               <p>{{etapes.step1_point1_text}}</p>
             </div>
             <div class="step__point">
-              <img src="images/reactivite.png" alt="" class="step__icon">
+              <img loading="lazy" decoding="async" src="images/reactivite.png" alt="" class="step__icon">
               <p class="step__point-title">{{etapes.step1_point2_title}}</p>
               <p>{{etapes.step1_point2_text}}</p>
             </div>
             <div class="step__point">
-              <img src="images/emotions.png" alt="" class="step__icon">
+              <img loading="lazy" decoding="async" src="images/emotions.png" alt="" class="step__icon">
               <p class="step__point-title">{{etapes.step1_point3_title}}</p>
               <p>{{etapes.step1_point3_text}}</p>
             </div>
             <div class="step__point">
-              <img src="images/monteevan.png" alt="" class="step__icon">
+              <img loading="lazy" decoding="async" src="images/monteevan.png" alt="" class="step__icon">
               <p class="step__point-title">{{etapes.step1_point4_title}}</p>
               <p>{{etapes.step1_point4_text}}</p>
             </div>
@@ -306,18 +324,18 @@
           <div class="step__grid-row">
             <div class="step__grid step__grid--2">
               <div class="step__point">
-                <img src="images/compotementvan.png" alt="" class="step__icon">
+                <img loading="lazy" decoding="async" src="images/compotementvan.png" alt="" class="step__icon">
                 <p class="step__point-title">{{etapes.step2_point1_title}}</p>
                 <p>{{etapes.step2_point1_text}}</p>
               </div>
               <div class="step__point">
-                <img src="images/meute.png" alt="" class="step__icon">
+                <img loading="lazy" decoding="async" src="images/meute.png" alt="" class="step__icon">
                 <p class="step__point-title">{{etapes.step2_point2_title}}</p>
                 <p>{{etapes.step2_point2_text}}</p>
               </div>
             </div>
 
-            <img src="images/baladeessai.png" alt="{{etapes.step2_image_alt}}" class="step__grid-image">
+            <img loading="lazy" decoding="async" src="images/baladeessai.webp" alt="{{etapes.step2_image_alt}}" class="step__grid-image">
           </div>
         </article>
       </div>
@@ -339,11 +357,11 @@
       <div class="pricing">
         <div class="pricing__toggle" role="group" aria-label="{{tarifs.toggle_aria_label}}">
           <button type="button" class="pricing__toggle-btn is-active" data-dogs="1" aria-pressed="true">
-            <img src="images/toggle1.png" alt="" class="pricing__toggle-icon">
+            <img loading="lazy" decoding="async" src="images/toggle1.png" alt="" class="pricing__toggle-icon">
             <span class="pricing__toggle-label">{{tarifs.toggle1_label}}</span>
           </button>
           <button type="button" class="pricing__toggle-btn" data-dogs="2" aria-pressed="false">
-            <img src="images/toggle2.png" alt="" class="pricing__toggle-icon">
+            <img loading="lazy" decoding="async" src="images/toggle2.png" alt="" class="pricing__toggle-icon">
             <span class="pricing__toggle-label">{{tarifs.toggle2_label}}</span>
           </button>
         </div>
@@ -361,7 +379,7 @@
             </div>
           </div>
 
-          <img src="images/chienseul.png" alt="{{tarifs.image_alt_1dog}}" id="pricing-image" class="pricing__image" loading="lazy">
+          <img src="images/chienseul.webp" alt="{{tarifs.image_alt_1dog}}" id="pricing-image" class="pricing__image" loading="lazy">
         </div>
       </div>
       </div>
@@ -371,7 +389,7 @@
     <section class="section section--cream" id="apropos" aria-labelledby="titre-apropos">
       <div class="about">
         <div class="about__text">
-          <h2 id="titre-apropos"><span class="text-promenade-accent">{{apropos.title_brand}}</span> <img src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"> {{apropos.title_rest}}</h2>
+          <h2 id="titre-apropos"><span class="text-promenade-accent">{{apropos.title_brand}}</span> <img loading="lazy" decoding="async" src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"> {{apropos.title_rest}}</h2>
           <p class="about__role">{{apropos.role}}</p>
 
           <p>{{apropos.text1}}</p>
@@ -385,10 +403,10 @@
 
         <div class="about__media">
           <div class="about__photos">
-            <img src="images/tetecam.png" alt="" class="about-sticker about-sticker--cam">
-            <img src="images/photocamille1.png" alt="{{apropos.photo1_alt}}" class="about-photo about-photo--1">
-            <img src="images/photocamille2.png" alt="{{apropos.photo2_alt}}" class="about-photo about-photo--2">
-            <img src="images/tetemaya.png" alt="" class="about-sticker about-sticker--maya">
+            <img loading="lazy" decoding="async" src="images/tetecam.png" alt="" class="about-sticker about-sticker--cam">
+            <img loading="lazy" decoding="async" src="images/photocamille1.webp" alt="{{apropos.photo1_alt}}" class="about-photo about-photo--1">
+            <img loading="lazy" decoding="async" src="images/photocamille2.webp" alt="{{apropos.photo2_alt}}" class="about-photo about-photo--2">
+            <img loading="lazy" decoding="async" src="images/tetemaya.png" alt="" class="about-sticker about-sticker--maya">
           </div>
 
           <div class="certifications">
@@ -401,24 +419,24 @@
           </div>
         </div>
 
-        <img src="images/camillebalade.png" alt="{{apropos.walk_image_alt}}" class="about__walk-image">
+        <img loading="lazy" decoding="async" src="images/camillebalade.webp" alt="{{apropos.walk_image_alt}}" class="about__walk-image">
       </div>
     </section>
 
     <!-- ============= CTA FINAL / CONTACT ============= -->
     <section class="section section--white" id="contact" aria-labelledby="titre-contact">
       <div class="final-cta">
-        <img src="images/ulane.png" alt="" class="final-cta__dog final-cta__dog--ulane">
-        <img src="images/merlin.png" alt="" class="final-cta__dog final-cta__dog--merlin">
-        <img src="images/simone.png" alt="" class="final-cta__dog final-cta__dog--simone">
-        <img src="images/nova.png" alt="" class="final-cta__dog final-cta__dog--nova">
+        <img loading="lazy" decoding="async" src="images/ulane.webp" alt="" class="final-cta__dog final-cta__dog--ulane">
+        <img loading="lazy" decoding="async" src="images/merlin.webp" alt="" class="final-cta__dog final-cta__dog--merlin">
+        <img loading="lazy" decoding="async" src="images/simone.webp" alt="" class="final-cta__dog final-cta__dog--simone">
+        <img loading="lazy" decoding="async" src="images/nova.webp" alt="" class="final-cta__dog final-cta__dog--nova">
 
         <div class="final-cta__dog-top">
-          <img src="images/merlin.png" alt="">
-          <img src="images/simone.png" alt="">
+          <img loading="lazy" decoding="async" src="images/merlin.webp" alt="">
+          <img loading="lazy" decoding="async" src="images/simone.webp" alt="">
         </div>
 
-        <h2 id="titre-contact">{{contact.title_start}} <span class="text-orange">{{contact.title_brand}} <img src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span> {{contact.title_end}}</h2>
+        <h2 id="titre-contact">{{contact.title_start}} <span class="text-orange">{{contact.title_brand}} <img loading="lazy" decoding="async" src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span> {{contact.title_end}}</h2>
         <p>{{contact.text}}</p>
 
         <div class="button-row">
@@ -429,12 +447,12 @@
         <p class="final-cta__zone">{{contact.zone}}</p>
 
         <div class="final-cta__dog-row">
-          <img src="images/ulane.png" alt="">
-          <img src="images/nova.png" alt="">
+          <img loading="lazy" decoding="async" src="images/ulane.webp" alt="">
+          <img loading="lazy" decoding="async" src="images/nova.webp" alt="">
         </div>
 
         <div class="final-cta__logo-frame">
-          <img src="images/logo.svg" alt="{{contact.logo_alt}}" class="final-cta__logo">
+          <img loading="lazy" decoding="async" src="images/logo.svg" alt="{{contact.logo_alt}}" class="final-cta__logo">
         </div>
       </div>
     </section>

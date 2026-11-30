@@ -93,8 +93,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const toggleButtons = document.querySelectorAll(".pricing__toggle-btn");
 
   const pricingImages = {
-    1: { src: "images/chienseul.png", alt: "Illustration d'un chien assis sur une souche" },
-    2: { src: "images/chienaccompagne.png", alt: "Illustration d'un chien assis sur une souche et d'un autre qui lui saute dessus pour s'amuser" },
+    1: { src: "images/chienseul.webp", alt: "Illustration d'un chien assis sur une souche" },
+    2: { src: "images/chienaccompagne.webp", alt: "Illustration d'un chien assis sur une souche et d'un autre qui lui saute dessus pour s'amuser" },
   };
 
   function renderPricing(dogCount) {

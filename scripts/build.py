@@ -251,6 +251,37 @@ def render_related_html(related):
     return "\n".join(cards)
 
 
+def article_jsonld(article, canonical):
+    data = {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": article["title"],
+        "description": article["excerpt"],
+        "datePublished": article["date"],
+        "dateModified": article["date"],
+        "inLanguage": "fr-FR",
+        "articleSection": article["category"],
+        "mainEntityOfPage": canonical,
+        "url": canonical,
+        "image": "https://toutoucrew.fr/images/hero.jpg",
+        "author": {
+            "@type": "Person",
+            "name": "Camille",
+            "jobTitle": "Éducateur canin et promeneur de chien",
+            "description": "Fondateur de Toutou Crew, éducateur canin certifié ACACED, formé à l'éducation canine chez EDUCHIEN et aux premiers secours canins avec la Protection Civile.",
+            "url": "https://toutoucrew.fr/#apropos",
+            "worksFor": {"@type": "LocalBusiness", "name": "Toutou Crew", "url": "https://toutoucrew.fr/"},
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Toutou Crew",
+            "url": "https://toutoucrew.fr/",
+            "logo": {"@type": "ImageObject", "url": "https://toutoucrew.fr/images/logo.svg"},
+        },
+    }
+    return json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
+
+
 def render_featured_html(article):
     return (
         "    <a class=\"blog-featured hero-intro hero-intro--up\" href=\"blog/{slug}.html\">\n"
@@ -342,6 +373,7 @@ def build_blog(fr_content, content_label, preview=False):
             "date_human": date_human(article["date"]),
             "body_html": render_body_html(article["body"]),
             "related_html": render_related_html(pick_related(article, articles)),
+            "jsonld": article_jsonld(article, f"https://toutoucrew.fr/blog/{article['slug']}.html"),
         }
         build_page(
             "blog-article.template.html",
@@ -392,6 +424,9 @@ def build(lang="fr", preview=False):
     content = json.loads(content_path.read_text(encoding="utf-8"))
     content_label = content_path.relative_to(ROOT)
     content["tarifs"]["tables_html"] = render_pricing_tables_html(content["tarifs"])
+    content["tarifs"]["jsonld_price_from"] = re.sub(r"\D", "", content["tarifs"]["pricing_1dog"][0]["prix"])
+    content["tarifs"]["jsonld_price_to"] = re.sub(r"\D", "", content["tarifs"]["pricing_1dog"][-1]["prix"])
+    content["tarifs"]["jsonld_trial_price"] = re.sub(r"\D", "", content["etapes"]["step2_badge"])
 
     for template_name, output_name in PAGES:
         build_page(template_name, output_name, content, content_label)

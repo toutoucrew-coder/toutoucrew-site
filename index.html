@@ -44,6 +44,7 @@
     "image": "https://toutoucrew.fr/images/hero.jpg",
     "email": "toutoucrew@gmail.com",
     "telephone": "+33679603262",
+    "priceRange": "35 € – 625 € / mois",
     "areaServed": {
       "@type": "Place",
       "name": "Paris 19e et environs (Laumière, Buttes-Chaumont, Jaurès, Ourcq, Flandre, Louis-Blanc), Pantin"
@@ -66,7 +67,24 @@
           "@type": "Service",
           "name": "Promenade de chien à Paris",
           "description": "Balade quotidienne en meute pour chien dans le Bois de Vincennes et la Forêt de Bondy."
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "140",
+          "priceCurrency": "EUR",
+          "unitText": "mois",
+          "description": "Abonnement mensuel sans engagement : de 140 € par mois (1 balade par semaine) à 625 € par mois (5 balades par semaine), pour un chien."
         }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Balade d'essai avec le groupe",
+          "description": "Première balade en conditions réelles avec la meute, après la rencontre offerte aux Buttes-Chaumont."
+        },
+        "price": "35",
+        "priceCurrency": "EUR"
       },
       {
         "@type": "Offer",
@@ -112,10 +130,10 @@
     </div>
 
     <div class="hero__media">
-      <img src="images/hero.jpg" alt="Groupe de promeneurs entourés d'une meute de chiens en forêt" class="hero__image" width="1360" height="904" loading="eager">
+      <img src="images/hero.webp" alt="Groupe de promeneurs entourés d'une meute de chiens en forêt" class="hero__image" width="1360" height="904" loading="eager">
       <h1 class="hero__title hero-intro hero-intro--up">Chaque jour,<br>une nouvelle aventure</h1>
       <p class="sr-only">Balade chien Paris en meute, promenade chien, éducation positive et naturelle dans le Bois de Vincennes et la Forêt de Bondy.</p>
-      <img src="images/illuhero.png" alt="Illustration de deux chiens jouant avec un bâton" class="hero__sticker hero-intro hero-intro--pop">
+      <img src="images/illuhero.webp" alt="Illustration de deux chiens jouant avec un bâton" class="hero__sticker hero-intro hero-intro--pop">
     </div>
 
     <div class="hero__content">
@@ -134,7 +152,7 @@
     <section class="section section--ville" id="concept" aria-labelledby="titre-ville">
       <div class="split split--illustration-left split--flat">
         <div class="split__media">
-          <img src="images/chienville.png" alt="Illustration d'un chien parisien tirant pour manger un os de poulet sur le sol" class="illustration illustration--ville">
+          <img loading="lazy" decoding="async" src="images/chienville.webp" alt="Illustration d'un chien parisien tirant pour manger un os de poulet sur le sol" class="illustration illustration--ville">
         </div>
         <div class="split__text">
           <h2 id="titre-ville">Avoir un chien en ville, c'est que du bonheur. Le sortir comme il le mérite, c'est une autre histoire.</h2>
@@ -147,12 +165,12 @@
     <section class="section section--white" aria-labelledby="titre-promenade">
       <div class="split split--illustration-right split--promenade">
         <div class="split__text">
-          <h2 id="titre-promenade"><span class="text-promenade-accent">Toutou Crew</span> <img src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"> <span class="text-promenade-dark">ce n'est pas juste une promenade.</span></h2>
+          <h2 id="titre-promenade"><span class="text-promenade-accent">Toutou Crew</span> <img loading="lazy" decoding="async" src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"> <span class="text-promenade-dark">ce n'est pas juste une promenade.</span></h2>
           <p>Chaque matin, le van Toutou Crew fait sa tournée dans le 19e et ses environs. Les chiens montent un par un, et c'est le départ. Direction le Bois de Vincennes ou la Forêt de Bondy, selon le jour.</p>
           <p>Deux heures en liberté, en meute, dans de vrais espaces naturels, encadrées par un promeneur de chien professionnel. Pas un service de garde. Une vraie expérience, pensée pour que votre chien rentre dépensé, heureux et chaque semaine, un peu meilleur qu'avant.</p>
         </div>
         <div class="split__media">
-          <img src="images/voiture.png" alt="Illustration du Van Toutou Crew avec les chiens à bord prêt à partir en forêt" class="illustration illustration--promenade">
+          <img loading="lazy" decoding="async" src="images/voiture.webp" alt="Illustration du Van Toutou Crew avec les chiens à bord prêt à partir en forêt" class="illustration illustration--promenade">
         </div>
       </div>
     </section>
@@ -165,24 +183,24 @@
             <h2 id="titre-vivre">Ce que votre compagnon va vivre.</h2>
             <p>Béton, laisse obligatoire, squares minuscules, odeurs de goudron. Votre chien fait le tour du pâté de maisons deux fois par jour et rentre avec la même énergie qu'au départ. Ce n'est pas sa faute. C'est juste qu'il n'a jamais eu l'occasion de vivre autrement. Avec le Toutou Crew, il découvre ce que c'est.</p>
           </div>
-          <img src="images/Chiencouche.png" alt="Illustration d'un chien heureux allongé sur le dos, les pattes en l'air" class="intro-dog-image">
+          <img loading="lazy" decoding="async" src="images/Chiencouche.webp" alt="Illustration d'un chien heureux allongé sur le dos, les pattes en l'air" class="intro-dog-image">
         </div>
 
         <div class="card-grid">
           <article class="card">
-            <img src="images/card-vie.jpg" alt="Chiens explorant librement un sous-bois" class="card__image" loading="lazy" width="500" height="320">
+            <img src="images/card-vie.webp" alt="Un corgi et un chien noir et blanc, bandanas orange Toutou Crew, tout sourire dans les feuilles d'automne en forêt" class="card__image" loading="lazy" width="500" height="320">
             <h3 class="card__title">Une vie rêvée</h3>
             <p class="card__text">Courir, renifler, creuser, nager, explorer, jouer avec ses potes en liberté, dans de vrais espaces naturels. Bois de Vincennes, Forêt de Bondy. Loin du bitume, loin des parkings, loin du bruit. Votre chien rentre épuisé dans le bon sens du terme : museau plein de bonnes odeurs, pattes fatiguées, tête apaisée. C'est ça, une vraie dépense.</p>
           </article>
 
           <article class="card">
-            <img src="images/card-meute.jpg" alt="Meute de chiens marchant en groupe sur un chemin forestier" class="card__image" loading="lazy" width="500" height="320">
+            <img src="images/card-meute.webp" alt="Trois chiens de la meute Toutou Crew explorant ensemble le bord d'un étang en forêt" class="card__image" loading="lazy" width="500" height="320">
             <h3 class="card__title">Une meute rigoureusement sélectionnée</h3>
             <p class="card__text">Ici, on ne mélange pas n'importe qui. Les balades Toutou Crew sont accessibles uniquement aux chiens éduqués, sans troubles du comportement. Chaque nouveau membre passe un test d'entrée en meute pour garantir une bonne socialisation et des groupes équilibrés, sécurisés.</p>
           </article>
 
           <article class="card">
-            <img src="images/card-rappel.jpg" alt="Chien courant en liberté dans une clairière" class="card__image" loading="lazy" width="500" height="320">
+            <img src="images/card-rappel.webp" alt="Deux chiens qui reviennent au rappel en courant sur un chemin de forêt couvert de feuilles" class="card__image" loading="lazy" width="500" height="320">
             <h3 class="card__title">Un rappel solide, pour une liberté méritée</h3>
             <p class="card__text">Un chien qui rappelle bien, c'est un chien qui peut vivre libre. À chaque balade, on travaille le rappel en éducation positive, avec des récompenses bien placées et une progression par petites étapes. Et pour le reste, on laisse la nature et la meute faire leur travail : au contact des autres chiens, votre chien apprend aussi par lui-même, sans même s'en rendre compte. Quand il progresse, il gagne en liberté. C'est aussi simple que ça.</p>
           </article>
@@ -197,15 +215,15 @@
     <!-- ============= UNE JOURNÉE AVEC LE TOUTOU CREW ============= -->
     <section class="section section--white" id="journee" aria-labelledby="titre-journee">
       <div class="journee-card">
-      <h2 id="titre-journee" class="section__title-center">Une journée avec le<br><span class="text-orange">Toutou Crew <img src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span></h2>
+      <h2 id="titre-journee" class="section__title-center">Une journée avec le<br><span class="text-orange">Toutou Crew <img loading="lazy" decoding="async" src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span></h2>
 
       <div class="journee-layout">
         <div class="timeline-photos">
-          <img src="images/sticker1.png" alt="Illustration d'une tête de chien loup portant un bandana Toutou Crew" class="timeline-sticker timeline-sticker--top">
-          <img src="images/journée1.png" alt="Balade en meute dans la forêt" class="timeline-photo timeline-photo--1">
-          <img src="images/journée2.png" alt="Balade en meute dans la forêt" class="timeline-photo timeline-photo--2">
-          <img src="images/journée3.png" alt="Balade en meute dans la forêt" class="timeline-photo timeline-photo--3">
-          <img src="images/sticker2.png" alt="Illustration d'une tête de corgi portant un bandana Toutou Crew" class="timeline-sticker timeline-sticker--bottom">
+          <img loading="lazy" decoding="async" src="images/sticker1.png" alt="Illustration d'une tête de chien loup portant un bandana Toutou Crew" class="timeline-sticker timeline-sticker--top">
+          <img loading="lazy" decoding="async" src="images/journée1.webp" alt="Camille, bandana orange au cou, au volant avec deux chiens du Crew installés à l'arrière de la voiture, en route pour la forêt" class="timeline-photo timeline-photo--1">
+          <img loading="lazy" decoding="async" src="images/journée2.webp" alt="Quatre chiens du Crew en bandana orange qui courent vers l'objectif sur un chemin de forêt couvert de feuilles d'automne" class="timeline-photo timeline-photo--2">
+          <img loading="lazy" decoding="async" src="images/journée3.webp" alt="Quatre chiens du Crew qui explorent la berge d'un étang en forêt, sous les feuilles jaunes de l'automne" class="timeline-photo timeline-photo--3">
+          <img loading="lazy" decoding="async" src="images/sticker2.png" alt="Illustration d'une tête de corgi portant un bandana Toutou Crew" class="timeline-sticker timeline-sticker--bottom">
         </div>
 
         <ol class="timeline">
@@ -250,7 +268,7 @@
     <section class="section section--cream" id="etapes" aria-labelledby="titre-etapes">
       <div class="etapes-card">
       <div class="section__intro">
-        <h2 id="titre-etapes">Rejoindre le <span class="text-orange">Crew <img src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span><br>ça ne s'improvise pas… et c'est fait exprès.</h2>
+        <h2 id="titre-etapes">Rejoindre le <span class="text-orange">Crew <img loading="lazy" decoding="async" src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span><br>ça ne s'improvise pas… et c'est fait exprès.</h2>
         <p>Pour que chaque balade collective soit sûre et agréable pour votre chien comme pour les autres, chaque nouveau membre passe par deux étapes avant d'intégrer le groupe. Pas de paperasse, pas de complications : juste le temps de se rencontrer et de vérifier que la balade vous convient.</p>
       </div>
 
@@ -270,22 +288,22 @@
 
           <div class="step__grid step__grid--4">
             <div class="step__point">
-              <img src="images/sociabilite.png" alt="" class="step__icon">
+              <img loading="lazy" decoding="async" src="images/sociabilite.png" alt="" class="step__icon">
               <p class="step__point-title">Sociabilité avec les congénères.</p>
               <p>On observe comment votre chien entre en contact avec ses futurs compagnons de balade.</p>
             </div>
             <div class="step__point">
-              <img src="images/reactivite.png" alt="" class="step__icon">
+              <img loading="lazy" decoding="async" src="images/reactivite.png" alt="" class="step__icon">
               <p class="step__point-title">Rappel.</p>
               <p>Un rappel qui fonctionne, même imparfait, est indispensable avant de passer en liberté.</p>
             </div>
             <div class="step__point">
-              <img src="images/emotions.png" alt="" class="step__icon">
+              <img loading="lazy" decoding="async" src="images/emotions.png" alt="" class="step__icon">
               <p class="step__point-title">Respect des autres chiens.</p>
               <p>Un chien harceleur ou trop envahissant peut fragiliser toute la dynamique du groupe.</p>
             </div>
             <div class="step__point">
-              <img src="images/monteevan.png" alt="" class="step__icon">
+              <img loading="lazy" decoding="async" src="images/monteevan.png" alt="" class="step__icon">
               <p class="step__point-title">Montée dans le van.</p>
               <p>Une première désensibilisation en douceur, pour que le jour J se passe sans stress.</p>
             </div>
@@ -306,18 +324,18 @@
           <div class="step__grid-row">
             <div class="step__grid step__grid--2">
               <div class="step__point">
-                <img src="images/compotementvan.png" alt="" class="step__icon">
+                <img loading="lazy" decoding="async" src="images/compotementvan.png" alt="" class="step__icon">
                 <p class="step__point-title">Comportement en van.</p>
                 <p>Est-il calme et serein pendant le trajet ?</p>
               </div>
               <div class="step__point">
-                <img src="images/meute.png" alt="" class="step__icon">
+                <img loading="lazy" decoding="async" src="images/meute.png" alt="" class="step__icon">
                 <p class="step__point-title">Cohésion avec la meute.</p>
                 <p>Suit-il le groupe naturellement, ou cherche-t-il à s'isoler ou à s'imposer aux autres ?</p>
               </div>
             </div>
 
-            <img src="images/baladeessai.png" alt="Deux chiens du Crew en balade d'essai" class="step__grid-image">
+            <img loading="lazy" decoding="async" src="images/baladeessai.webp" alt="Deux chiens du Crew en balade d'essai" class="step__grid-image">
           </div>
         </article>
       </div>
@@ -339,11 +357,11 @@
       <div class="pricing">
         <div class="pricing__toggle" role="group" aria-label="Nombre de chiens">
           <button type="button" class="pricing__toggle-btn is-active" data-dogs="1" aria-pressed="true">
-            <img src="images/toggle1.png" alt="" class="pricing__toggle-icon">
+            <img loading="lazy" decoding="async" src="images/toggle1.png" alt="" class="pricing__toggle-icon">
             <span class="pricing__toggle-label">J'ai un seul chien<br>dans mon foyer</span>
           </button>
           <button type="button" class="pricing__toggle-btn" data-dogs="2" aria-pressed="false">
-            <img src="images/toggle2.png" alt="" class="pricing__toggle-icon">
+            <img loading="lazy" decoding="async" src="images/toggle2.png" alt="" class="pricing__toggle-icon">
             <span class="pricing__toggle-label">J'ai deux chiens<br>dans mon foyer</span>
           </button>
         </div>
@@ -422,7 +440,7 @@
             </div>
           </div>
 
-          <img src="images/chienseul.png" alt="Illustration d'un chien assis sur une souche" id="pricing-image" class="pricing__image" loading="lazy">
+          <img src="images/chienseul.webp" alt="Illustration d'un chien assis sur une souche" id="pricing-image" class="pricing__image" loading="lazy">
         </div>
       </div>
       </div>
@@ -432,7 +450,7 @@
     <section class="section section--cream" id="apropos" aria-labelledby="titre-apropos">
       <div class="about">
         <div class="about__text">
-          <h2 id="titre-apropos"><span class="text-promenade-accent">Toutou Crew</span> <img src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"> c'est aussi l'histoire d'une reconversion.</h2>
+          <h2 id="titre-apropos"><span class="text-promenade-accent">Toutou Crew</span> <img loading="lazy" decoding="async" src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"> c'est aussi l'histoire d'une reconversion.</h2>
           <p class="about__role">Camille, promeneur &amp; éducateur canin</p>
 
           <p>Pendant 13 ans, j'ai travaillé comme designer produit dans le conseil. J'aidais des entreprises à créer des sites, des applications mobiles, des expériences numériques. J'aimais ce métier et le contact humain. Jusqu'au moment où ce métier a commencé à changer, et où je me suis rendu compte que la version qu'il devenait n'était plus celle que j'avais choisie.</p>
@@ -446,10 +464,10 @@
 
         <div class="about__media">
           <div class="about__photos">
-            <img src="images/tetecam.png" alt="" class="about-sticker about-sticker--cam">
-            <img src="images/photocamille1.png" alt="Camille, fondateur de Toutou Crew, en balade avec son chien roumain Maya" class="about-photo about-photo--1">
-            <img src="images/photocamille2.png" alt="Camille en balade à vélo avec son chien Maya dans son sac à dos" class="about-photo about-photo--2">
-            <img src="images/tetemaya.png" alt="" class="about-sticker about-sticker--maya">
+            <img loading="lazy" decoding="async" src="images/tetecam.png" alt="" class="about-sticker about-sticker--cam">
+            <img loading="lazy" decoding="async" src="images/photocamille1.webp" alt="Camille, fondateur de Toutou Crew, en balade avec son chien roumain Maya" class="about-photo about-photo--1">
+            <img loading="lazy" decoding="async" src="images/photocamille2.webp" alt="Camille en balade à vélo avec son chien Maya dans son sac à dos" class="about-photo about-photo--2">
+            <img loading="lazy" decoding="async" src="images/tetemaya.png" alt="" class="about-sticker about-sticker--maya">
           </div>
 
           <div class="certifications">
@@ -462,24 +480,24 @@
           </div>
         </div>
 
-        <img src="images/camillebalade.png" alt="Camille en balade avec plusieurs chiens en laisse" class="about__walk-image">
+        <img loading="lazy" decoding="async" src="images/camillebalade.webp" alt="Camille en balade avec plusieurs chiens en laisse" class="about__walk-image">
       </div>
     </section>
 
     <!-- ============= CTA FINAL / CONTACT ============= -->
     <section class="section section--white" id="contact" aria-labelledby="titre-contact">
       <div class="final-cta">
-        <img src="images/ulane.png" alt="" class="final-cta__dog final-cta__dog--ulane">
-        <img src="images/merlin.png" alt="" class="final-cta__dog final-cta__dog--merlin">
-        <img src="images/simone.png" alt="" class="final-cta__dog final-cta__dog--simone">
-        <img src="images/nova.png" alt="" class="final-cta__dog final-cta__dog--nova">
+        <img loading="lazy" decoding="async" src="images/ulane.webp" alt="" class="final-cta__dog final-cta__dog--ulane">
+        <img loading="lazy" decoding="async" src="images/merlin.webp" alt="" class="final-cta__dog final-cta__dog--merlin">
+        <img loading="lazy" decoding="async" src="images/simone.webp" alt="" class="final-cta__dog final-cta__dog--simone">
+        <img loading="lazy" decoding="async" src="images/nova.webp" alt="" class="final-cta__dog final-cta__dog--nova">
 
         <div class="final-cta__dog-top">
-          <img src="images/merlin.png" alt="">
-          <img src="images/simone.png" alt="">
+          <img loading="lazy" decoding="async" src="images/merlin.webp" alt="">
+          <img loading="lazy" decoding="async" src="images/simone.webp" alt="">
         </div>
 
-        <h2 id="titre-contact">Prêt à rejoindre le <span class="text-orange">Crew <img src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span> ?</h2>
+        <h2 id="titre-contact">Prêt à rejoindre le <span class="text-orange">Crew <img loading="lazy" decoding="async" src="images/tetechien.svg" alt="" aria-hidden="true" class="titre-icon"></span> ?</h2>
         <p>Commencez par une balade de rencontre offerte aux Buttes-Chaumont, sans engagement. Écrivez-moi et on trouve un créneau qui vous convient.</p>
 
         <div class="button-row">
@@ -490,12 +508,12 @@
         <p class="final-cta__zone">Zone d'intervention : Paris 19e et environs (Laumière, Buttes-Chaumont, Jaurès, Ourcq, Flandre, Louis-Blanc), Pantin.</p>
 
         <div class="final-cta__dog-row">
-          <img src="images/ulane.png" alt="">
-          <img src="images/nova.png" alt="">
+          <img loading="lazy" decoding="async" src="images/ulane.webp" alt="">
+          <img loading="lazy" decoding="async" src="images/nova.webp" alt="">
         </div>
 
         <div class="final-cta__logo-frame">
-          <img src="images/logo.svg" alt="Toutou Crew" class="final-cta__logo">
+          <img loading="lazy" decoding="async" src="images/logo.svg" alt="Toutou Crew" class="final-cta__logo">
         </div>
       </div>
     </section>
