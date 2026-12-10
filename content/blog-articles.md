@@ -217,7 +217,7 @@ La balade a lieu, presque toujours. Un chien n'est pas en sucre, et la pluie ou 
 
 ## Le rappel, travaillé en conditions réelles
 
-C'est sans doute la question la plus fréquente : comment être sûr qu'un chien en liberté au milieu d'une forêt ne se sauve pas. La réponse tient en un mot, le rappel, mais surtout dans la manière dont il est travaillé : pas en salle, pas sur un terrain vide, mais directement en situation, avec de vraies distractions, dans un cadre où la liberté n'est accordée que progressivement, à mesure que la confiance s'installe des deux côtés. C'est tout l'enjeu d'une vraie balade en meute plutôt que d'une balade classique en laisse.
+C'est sans doute la question la plus fréquente : comment être sûr qu'un chien en liberté au milieu d'une forêt ne se sauve pas. La réponse tient en un mot, le rappel, mais surtout dans la manière dont il est travaillé : pas en salle, pas sur un terrain vide, mais directement en situation, avec de vraies distractions, dans un cadre où la liberté n'est accordée que progressivement, à mesure que la confiance s'installe des deux côtés. Un nouveau commence en longe, fait des exercices de rappel pendant la balade, et gagne sa liberté au fil de ses progrès. C'est tout l'enjeu d'une vraie balade en meute plutôt que d'une balade classique en laisse.
 
 C'est là toute la différence avec des cours d'éducation donnés hors contexte. Ici, l'éducation positive (le rappel, récompensé à chaque retour) et l'éducation naturelle (tout ce que le chien apprend seul, au contact de la forêt et des autres chiens) se font exactement là où elles devront ensuite servir.
 
@@ -674,15 +674,15 @@ Tout commence dans un endroit sans distraction, un couloir, un jardin calme, jam
 
 Une fois ce socle posé, on augmente progressivement la difficulté en suivant ce qu'on appelle les 3D : la distance, la durée, puis la distraction (un jouet au sol, un passant au loin), une seule à la fois, toujours en restant dans ce que le chien est capable de réussir à ce stade là. Plus on va lentement, plus ça va vite. C'est le même principe que pour n'importe quel apprentissage en éducation positive, avancer par petites étapes réussies plutôt que de viser directement l'exercice parfait. Avant d'envisager la liberté totale, une longe longue permet de garder un filet de sécurité tout en laissant au chien une vraie sensation d'autonomie.
 
-## Pourquoi c'est un prérequis absolu avant toute liberté
+## En longe d'abord, la liberté se gagne ensuite
 
-Chez Toutou Crew, un rappel qui fonctionne, même imparfait, fait partie des conditions non négociables avant qu'un chien puisse être lâché en liberté pendant une balade en meute au Bois de Vincennes ou en Forêt de Bondy. Ce n'est jamais une question de confiance envers le chien en général, mais de sécurité concrète : pouvoir le récupérer rapidement s'il s'approche d'une route, d'un cycliste, ou d'un autre animal. Un rappel solide, c'est littéralement ce qui ouvre la porte à la liberté, en toute sécurité, plutôt qu'une contrainte de plus.
+Chez Toutou Crew, un chien n'a pas besoin d'un rappel parfait pour rejoindre la meute : c'est quelque chose qu'on travaille. Au départ, il fait la balade en longe au Bois de Vincennes ou en Forêt de Bondy, il explore, renifle et joue avec les autres, avec un filet de sécurité. Tout au long de la sortie, je glisse des petits exercices pour renforcer son rappel, et c'est selon son comportement qu'il gagne sa liberté, à son rythme. Ce n'est jamais une question de confiance envers le chien en général, mais de sécurité concrète : pouvoir le récupérer rapidement s'il s'approche d'une route, d'un cycliste, ou d'un autre animal. Un rappel solide, c'est littéralement ce qui ouvre la porte à la liberté, en toute sécurité, plutôt qu'une contrainte de plus.
 
 ## Le temps que ça prend, honnêtement
 
 Certains chiens répondent bien en quelques semaines, d'autres ont besoin de plusieurs mois, surtout s'ils ont déjà pris de mauvaises habitudes ou s'ils sont naturellement très attirés par tout ce qui bouge. Ce n'est jamais un exercice figé une fois acquis : même un rappel solide se travaille régulièrement, un peu comme on entretient n'importe quelle autre habitude.
 
-Si le rappel de votre chien n'est pas encore fiable, n'hésitez pas à m'en parler. C'est exactement le genre de travail qu'on peut construire ensemble, à Paris, avant d'envisager de vraies sorties en liberté.
+Si le rappel de votre chien n'est pas encore fiable, n'hésitez pas à m'en parler. C'est exactement le genre de travail qu'on peut construire ensemble, à Paris, directement pendant les balades, en longe pour commencer.
 
 Camille, éducateur canin et dog walker certifié ACACED, secteur Laumière et Buttes-Chaumont.
 %%% NOUVEL ARTICLE %%%
